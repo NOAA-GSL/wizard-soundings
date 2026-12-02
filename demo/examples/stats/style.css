@@ -324,7 +324,7 @@ div.rollover.selected {
 .viz-item,
 .boxplot-wrapper {
     background: var(--library-bg);
-    border: 1px solid var(--viz-border);
+    border: 0px solid var(--viz-border);
     box-sizing: border-box;
 }
 
